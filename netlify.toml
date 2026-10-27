@@ -1,5 +1,6 @@
 [build]
-  publish = "."
+  command = "node scripts/build.mjs"
+  publish = "dist"
 
 [[headers]]
   for = "/assets/*"
@@ -10,3 +11,185 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# One URL per page: extensionless variants (served 200 by Netlify) redirect to the canonical .html
+[[redirects]]
+  from = "/team"
+  to = "/team.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/remo-mairhofer"
+  to = "/remo-mairhofer.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tomasz-klimek"
+  to = "/tomasz-klimek.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/private-clients"
+  to = "/private-clients.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/digital-business"
+  to = "/digital-business.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/finanzmarktrecht"
+  to = "/finanzmarktrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gesellschaftsrecht"
+  to = "/gesellschaftsrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/immobilienrecht"
+  to = "/immobilienrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/streitbeilegung"
+  to = "/streitbeilegung.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemap"
+  to = "/sitemap.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/data-protection"
+  to = "/data-protection.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/imprint"
+  to = "/imprint.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/team"
+  to = "/en/team.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/remo-mairhofer"
+  to = "/en/remo-mairhofer.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/tomasz-klimek"
+  to = "/en/tomasz-klimek.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/private-clients"
+  to = "/en/private-clients.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/digital-business"
+  to = "/en/digital-business.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/finanzmarktrecht"
+  to = "/en/finanzmarktrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/gesellschaftsrecht"
+  to = "/en/gesellschaftsrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/immobilienrecht"
+  to = "/en/immobilienrecht.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/streitbeilegung"
+  to = "/en/streitbeilegung.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/sitemap"
+  to = "/en/sitemap.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/data-protection"
+  to = "/en/data-protection.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/imprint"
+  to = "/en/imprint.html"
+  status = 301
+  force = true
+
+# 301s for URLs of the old site (/de/ and /en/ structure)
+[[redirects]]
+  from = "/de/imprint.html"
+  to = "/imprint.html"
+  status = 301
+
+[[redirects]]
+  from = "/de/privacy-policy.html"
+  to = "/data-protection.html"
+  status = 301
+
+[[redirects]]
+  from = "/en/privacy-policy.html"
+  to = "/en/data-protection.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy.html"
+  to = "/data-protection.html"
+  status = 301
+
+[[redirects]]
+  from = "/de"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/de/*"
+  to = "/"
+  status = 301
+
+# Unknown old English URLs land on the English homepage (existing /en/ files take precedence)
+[[redirects]]
+  from = "/en/*"
+  to = "/en/"
+  status = 301
