@@ -546,6 +546,12 @@ img { display: block; max-width: 100%; }
   transition: opacity 0.2s;
 }
 .partner-card-link:hover { opacity: 0.75; }
+/* Wide screens: title on one line (photo stays 280px); narrower screens wrap to two lines */
+@media (min-width: 1024px) {
+  .partner-card { width: auto; }
+  .partner-card-photo { width: 280px; }
+  .partner-card-title { white-space: nowrap; }
+}
 
 /* ─── FAQ (Homepage) ─────────────────────────────────────────── */
 #faq {
