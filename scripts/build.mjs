@@ -72,9 +72,9 @@ const PAGES = {
 
 // German attribute text (alt, aria-label) that is not in i18n.js
 const ATTR_EN = {
-  'Büro Schaan': 'Schaan office',
-  'Büro Wien': 'Vienna office',
-  'Büro Kraków': 'Kraków office',
+  'Büro Schaan': 'Office Schaan',
+  'Büro Wien': 'Office Vienna',
+  'Büro Kraków': 'Office Kraków',
   'Bank-, Versicherungs- und Finanzmarktrecht': 'Banking, Insurance & Financial Markets Law',
   'Gesellschafts- und Handelsrecht': 'Corporate & Commercial Law',
   'Immobilien- und Baurecht': 'Real Estate & Construction Law',
