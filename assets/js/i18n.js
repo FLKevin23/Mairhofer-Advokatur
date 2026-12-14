@@ -30,7 +30,7 @@ const translations = {
     // Partners
     'partners.heading':       'Ihr Ansprechpartner',
     'partners.remo.title':    'Rechtsanwalt | Treuhänder | <span class="accent">Gründer & CEO</span>',
-    'partners.tomasz.title':  'Rechtsanwalt (FL, A & PL) | Öffentlicher Notar | <span class="accent">Partner</span>',
+    'partners.tomasz.title':  'Rechtsanwalt (LI, AT & PL) | Öffentlicher Notar | <span class="accent">Partner</span>',
     'partners.viewprofile':   'Profil ansehen →',
 
     // FAQ
@@ -368,7 +368,7 @@ const translations = {
     // Partners
     'partners.heading':       'Your Contact',
     'partners.remo.title':    'Attorney-at-Law | Trustee | <span class="accent">Founder & CEO</span>',
-    'partners.tomasz.title':  'Attorney-at-Law (FL, A & PL) | Public Notary | <span class="accent">Partner</span>',
+    'partners.tomasz.title':  'Attorney-at-Law (LI, AT & PL) | Public Notary | <span class="accent">Partner</span>',
     'partners.viewprofile':   'View profile →',
 
     // FAQ

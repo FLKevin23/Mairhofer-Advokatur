@@ -8,7 +8,7 @@ Mairhofer Advokatur is a boutique law firm based in Schaan, Liechtenstein. The f
 - /: Homepage: about the firm, practice areas, team overview, FAQ, contact
 - /team.html: Team: overview linking to individual partner profiles
 - /remo-mairhofer.html: Remo Mairhofer: Rechtsanwalt, Treuhänder, Gründer & CEO of Mairhofer Advokatur
-- /tomasz-klimek.html: Dr. Tomasz Klimek: Rechtsanwalt (FL, A & PL), Öffentlicher Notar, Partner
+- /tomasz-klimek.html: Dr. Tomasz Klimek: Rechtsanwalt (LI, AT & PL), Öffentlicher Notar, Partner
 - /private-clients.html: Private Clients & Non-Profits: legal services for individuals and foundations
 - /digital-business.html: Digital Business: tech law, data protection, digital contracts
 - /finanzmarktrecht.html: Bank-, Versicherungs- und Finanzmarktrecht: financial market regulation
@@ -22,8 +22,8 @@ Mairhofer Advokatur is a boutique law firm based in Schaan, Liechtenstein. The f
 - /imprint.html: Impressum: legal notice
 
 ## Contact
-- Büro Schaan: Im Bretscha 7, FL-9494 Schaan, Liechtenstein, +423 340 11 20
-- Büro Wien: Mahlerstraße 13/1B, A-1010 Wien, Austria, +43 1 904 31 34
+- Büro Schaan: Im Bretscha 7, LI-9494 Schaan, Liechtenstein, +423 340 11 20
+- Büro Wien: Mahlerstraße 13/1B, AT-1010 Wien, Austria, +43 1 904 31 34
 - Büro Kraków: ul. Kielecka 19, PL-31-523 Kraków, Poland, +48 600 786 706
 - Email: office@m-advokatur.li
 - LinkedIn (company): https://www.linkedin.com/company/mairhofer-advokatur/
