@@ -218,6 +218,7 @@ img { display: block; max-width: 100%; }
   text-transform: uppercase;
   color: #ffffff;
   padding: 8px 16px;
+  line-height: normal;
   display: flex;
   align-items: center;
   gap: 9px;
