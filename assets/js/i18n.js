@@ -386,9 +386,9 @@ const translations = {
 
     // Contact
     'contact.heading':        'Get in touch.',
-    'contact.office.schaan':  'Schaan Office',
-    'contact.office.wien':    'Vienna Office',
-    'contact.office.krakau':  'Kraków Office',
+    'contact.office.schaan':  'Office Schaan',
+    'contact.office.wien':    'Office Vienna',
+    'contact.office.krakau':  'Office Kraków',
     'contact.country.li':     'Principality of Liechtenstein',
     'contact.country.at':     'Austria',
     'contact.country.pl':     'Poland',
@@ -669,9 +669,9 @@ const translations = {
     'li.contact.label':        'Contact',
     'li.contact.heading':      'Your next step<br />is an <em>email.</em>',
     'li.contact.sub':          'We respond personally. No contact form, no call centre.',
-    'li.office.schaan':        'Schaan Office',
-    'li.office.wien':          'Vienna Office',
-    'li.office.krakow':        'Kraków Office',
+    'li.office.schaan':        'Office Schaan',
+    'li.office.wien':          'Office Vienna',
+    'li.office.krakow':        'Office Kraków',
     'li.learn.more':           'Learn more →',
   }
 };
