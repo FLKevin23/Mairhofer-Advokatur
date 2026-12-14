@@ -65,11 +65,13 @@
       <img src="assets/images/logo/MAIRHOFER ADVOKATUR.png" alt="Mairhofer Advokatur" class="nav-logo-img" />
     </a>
     <div class="nav-right">
-      <div class="lang-switcher" role="group" aria-label="Sprache">
-        <a class="active" href="/streitbeilegung.html" hreflang="de" lang="de" aria-current="true">DE</a>
-        <span class="lang-divider" aria-hidden="true">|</span>
-        <a href="/en/streitbeilegung.html" hreflang="en" lang="en">EN</a>
-      </div>
+      <details class="lang-menu">
+        <summary class="lang-btn" aria-label="Sprache wählen">DE<span class="menu-arrow" aria-hidden="true"></span></summary>
+        <div class="lang-dropdown">
+          <a class="active" href="/streitbeilegung.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+          <a href="/en/streitbeilegung.html" hreflang="en" lang="en">English</a>
+        </div>
+      </details>
 
       <button class="nav-menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-dropdown">
         Menu <span class="menu-arrow" aria-hidden="true"></span>
@@ -252,5 +254,6 @@
     }
   </script>
 
+  <script src="assets/js/lang-menu.js?v=1" defer></script>
 </body>
 </html>

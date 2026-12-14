@@ -160,8 +160,9 @@ function toEnglish(html, name) {
   h = h.replace(/(<meta property="og:locale" content=")de_LI/, '$1en_GB');
 
   // Language switcher: mark EN as the current version
-  h = h.replace(/<a class="active" (href="[^"]*" hreflang="de" lang="de") aria-current="true">DE<\/a>/, '<a $1>DE</a>');
-  h = h.replace(/<a (href="[^"]*" hreflang="en" lang="en")>EN<\/a>/, '<a class="active" $1 aria-current="true">EN</a>');
+  h = h.replace(/<a class="active" (href="[^"]*" hreflang="de" lang="de") aria-current="true">Deutsch<\/a>/, '<a $1>Deutsch</a>');
+  h = h.replace(/<a (href="[^"]*" hreflang="en" lang="en")>English<\/a>/, '<a class="active" $1 aria-current="true">English</a>');
+  h = h.replace(/<summary class="lang-btn" aria-label="Sprache wählen">DE</, '<summary class="lang-btn" aria-label="Choose language">EN<');
 
   h = translateElements(h);
   h = h.replace(/\b(alt|aria-label)="([^"]*)"/g, (all, attr, val) => {

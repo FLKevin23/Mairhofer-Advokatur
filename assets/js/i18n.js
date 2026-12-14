@@ -695,6 +695,10 @@ function applyLanguage(lang) {
     btn.classList.toggle('active', isActive);
     btn.setAttribute('aria-pressed', isActive);
   });
+
+  // Language button label + close its dropdown
+  document.querySelectorAll('.lang-btn-label').forEach(el => { el.textContent = lang.toUpperCase(); });
+  document.querySelectorAll('details.lang-menu[open]').forEach(d => d.removeAttribute('open'));
 }
 
 document.addEventListener('DOMContentLoaded', () => {
